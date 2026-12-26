@@ -1,0 +1,4 @@
+-- Phase 1 uses Supabase Realtime Presence/Broadcast for ephemeral room state.
+-- No SQL table is required for the initial room prototype.
+-- Before adding persistent profiles, scores, or leaderboards, create tables with
+-- Row Level Security enabled and validate all rewards server-side.
